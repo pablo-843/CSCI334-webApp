@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "oCyG0G3qf6I=",
+  "dgSpecHash": "KkReX4CN3l8=",
   "success": true,
-  "projectFilePath": "C:\\Users\\aguil\\MyApp\\Backend\\Backend.csproj",
+  "projectFilePath": "/home/pablo/CSCI334-webApp/Backend/Backend.csproj",
   "expectedPackageFiles": [],
   "logs": []
 }
