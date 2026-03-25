@@ -10,9 +10,9 @@ function Navbar() {
       </Link>
       <ul className="navbar-links">
         <li><Link to="/" className="navbar-link">Home</Link></li>
-        <li><Link to="/help" className="navbar-link">Race Info</Link></li>
+        <li><Link to="/raceinfo" className="navbar-link">Race Info</Link></li>
         <li><Link to="/login" className="navbar-link">Log in</Link></li>
-        <li><Link to="/signup" className="navbar-link signup-link">Sign up</Link></li>
+        <li><Link to="/register" className="navbar-link signup-link">Sign up</Link></li>
       </ul>
     </nav>
   );
