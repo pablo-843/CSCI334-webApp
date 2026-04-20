@@ -1,7 +1,7 @@
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import Navbar from './pages/Navigationbar';
 import Home from './pages/Home';
-import RaceInfo from './pages/RaceInfo';
+import RaceInfo from './pages/RaceInfo.jsx';
 import Register from './pages/Register';
 import Login from './pages/Login';
 import Dashboard from './pages/Dashboard';

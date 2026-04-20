@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import logo from '../assets/5kpic.png';
+import './Register.css';
 
 function Register() {
 
@@ -106,18 +107,18 @@ function Register() {
   }
 
   return (
-    <div style={styles.page}>
-      <div style={styles.card}>
+    <div className="signup-page">
+      <div className="signup-card">
 
-        <img src={logo} alt="Run for Bright Futures" style={styles.logo} />
-        <h2 style={styles.title}>Create Your Account</h2>
-        <p style={styles.subtitle}>Register to run in the June 19th charity 5K — it's free!</p>
+        <img src={logo} alt="Run for Bright Futures" className="signup-logo" />
+        <h2 className="signup-title">Create Your Account</h2>
+        <p className="signup-subtitle">Register to run in the June 19th charity 5K — it's free!</p>
 
         {/* Error box — only shows when there are problems */}
         {errors.length > 0 && (
-          <div style={styles.errorBox}>
+          <div className="signup-error-box">
             <strong>⚠️ Please fix the following:</strong>
-            <ul style={{ marginTop: 8, paddingLeft: 20 }}>
+            <ul className="signup-error-list">
               {errors.map((err, i) => <li key={i}>{err}</li>)}
             </ul>
           </div>
@@ -125,78 +126,78 @@ function Register() {
 
         {/* Success message */}
         {success && (
-          <div style={styles.successBox}>
+          <div className="signup-success-box">
             ✅ Account created!{' '}
-            <Link to="/login" style={{ color: '#1E8C5A', fontWeight: 700 }}>
+            <Link to="/login" className="signup-success-link">
               Click here to log in.
             </Link>
           </div>
         )}
 
-        <form onSubmit={handleSubmit} style={styles.form}>
+        <form onSubmit={handleSubmit} className="signup-form">
 
-          <div style={styles.field}>
-            <label style={styles.label}>Full Name</label>
+          <div className="signup-field">
+            <label className="signup-label">Full Name</label>
             <input
               name="name"
               type="text"
               value={form.name}
               onChange={handleChange}
-              style={{ ...styles.input, ...(fieldErrors.name ? styles.inputError : {}) }}
+              className={`signup-input${fieldErrors.name ? ' signup-input-error' : ''}`}
             />
           </div>
 
-          <div style={styles.field}>
-            <label style={styles.label}>Email Address</label>
+          <div className="signup-field">
+            <label className="signup-label">Email Address</label>
             <input
               name="email"
               type="email"
               value={form.email}
               onChange={handleChange}
-              style={{ ...styles.input, ...(fieldErrors.email ? styles.inputError : {}) }}
+              className={`signup-input${fieldErrors.email ? ' signup-input-error' : ''}`}
             />
           </div>
 
           {/* Age and Emergency Phone side by side */}
-          <div style={styles.row}>
-            <div style={styles.field}>
-              <label style={styles.label}>Age</label>
+          <div className="signup-row">
+            <div className="signup-field">
+              <label className="signup-label">Age</label>
               <input
                 name="age"
                 type="number"
                 value={form.age}
                 onChange={handleChange}
-                style={{ ...styles.input, ...(fieldErrors.age ? styles.inputError : {}) }}
+                className={`signup-input${fieldErrors.age ? ' signup-input-error' : ''}`}
               />
             </div>
-            <div style={styles.field}>
-              <label style={styles.label}>Emergency Phone</label>
+            <div className="signup-field">
+              <label className="signup-label">Emergency Phone</label>
               <input
                 name="emergencyPhone"
                 type="tel"
                 placeholder="(843) 555-0000"
                 value={form.emergencyPhone}
                 onChange={handleChange}
-                style={{ ...styles.input, ...(fieldErrors.emergencyPhone ? styles.inputError : {}) }}
+                className={`signup-input${fieldErrors.emergencyPhone ? ' signup-input-error' : ''}`}
               />
             </div>
           </div>
 
-          <div style={styles.field}>
-            <label style={styles.label}>Password</label>
+          <div className="signup-field">
+            <label className="signup-label">Password</label>
             <input
               name="password"
               type="password"
               value={form.password}
               onChange={handleChange}
-              style={{ ...styles.input, ...(fieldErrors.password ? styles.inputError : {}) }}
+              className={`signup-input${fieldErrors.password ? ' signup-input-error' : ''}`}
             />
           </div>
 
-          <div style={styles.field}>
-            <label style={styles.label}>
+          <div className="signup-field">
+            <label className="signup-label">
               Team Name{' '}
-              <span style={{ color: '#7A839A', fontWeight: 400 }}>(optional — letters & numbers only)</span>
+              <span className="signup-team-note">(optional — letters & numbers only)</span>
             </label>
             <input
               name="teamName"
@@ -204,19 +205,19 @@ function Register() {
               placeholder="e.g. FastFeet22"
               value={form.teamName}
               onChange={handleChange}
-              style={{ ...styles.input, ...(fieldErrors.teamName ? styles.inputError : {}) }}
+              className={`signup-input${fieldErrors.teamName ? ' signup-input-error' : ''}`}
             />
           </div>
 
-          <button type="submit" disabled={loading} style={styles.button}>
+          <button type="submit" disabled={loading} className="signup-button">
             {loading ? 'Creating Account...' : 'Create Account'}
           </button>
 
         </form>
 
-        <p style={styles.footer}>
+        <p className="signup-footer">
           Already have an account?{' '}
-          <Link to="/login" style={{ color: '#FF6B4A', fontWeight: 600 }}>
+          <Link to="/login" className="signup-footer-link">
             Log in here
           </Link>
         </p>
@@ -226,113 +227,5 @@ function Register() {
   );
 }
 
-const styles = {
-  page: {
-    background: '#FFF9F5',
-    minHeight: '100vh',
-    display: 'flex',
-    alignItems: 'center',
-    justifyContent: 'center',
-    padding: '40px 20px',
-  },
-  card: {
-    background: '#fff',
-    borderRadius: 16,
-    padding: '42px 48px',
-    boxShadow: '0 4px 30px rgba(0,0,0,0.1)',
-    width: '100%',
-    maxWidth: 560,
-  },
-  logo: {
-    width: 80,
-    height: 80,
-    borderRadius: 12,
-    objectFit: 'cover',
-    display: 'block',
-    margin: '0 auto 16px',
-  },
-  title: {
-    textAlign: 'center',
-    fontSize: 26,
-    color: '#1A2744',
-    marginBottom: 6,
-  },
-  subtitle: {
-    textAlign: 'center',
-    color: '#7A839A',
-    fontSize: 14,
-    marginBottom: 24,
-  },
-  errorBox: {
-    background: '#FFF0EE',
-    border: '1px solid #FFBDB5',
-    borderRadius: 8,
-    padding: '14px 16px',
-    marginBottom: 20,
-    color: '#D93025',
-    fontSize: 13,
-  },
-  successBox: {
-    background: '#EDFAF3',
-    border: '1px solid #A3DBBF',
-    borderRadius: 8,
-    padding: '14px 16px',
-    marginBottom: 20,
-    color: '#1E8C5A',
-    fontSize: 13,
-    fontWeight: 600,
-  },
-  form: {
-    display: 'flex',
-    flexDirection: 'column',
-    gap: 16,
-  },
-  row: {
-    display: 'grid',
-    gridTemplateColumns: '1fr 1fr',
-    gap: 16,
-  },
-  field: {
-    display: 'flex',
-    flexDirection: 'column',
-    gap: 6,
-  },
-  label: {
-    fontSize: 13,
-    fontWeight: 600,
-    color: '#1A2744',
-  },
-  input: {
-    border: '1.5px solid #ddd',
-    borderRadius: 8,
-    padding: '11px 14px',
-    fontSize: 14,
-    outline: 'none',
-    width: '100%',
-    boxSizing: 'border-box',
-  },
-  inputError: {
-    borderColor: '#D93025',
-    background: '#FFF5F4',
-  },
-  button: {
-    background: '#FF6B4A',
-    color: '#fff',
-    border: 'none',
-    padding: 13,
-    borderRadius: 10,
-    fontSize: 15,
-    fontWeight: 600,
-    cursor: 'pointer',
-    marginTop: 4,
-    width: '100%',
-  },
-  footer: {
-    textAlign: 'center',
-    marginTop: 20,
-    fontSize: 13,
-    color: '#7A839A',
-  },
-};
-
 export default Register;
+

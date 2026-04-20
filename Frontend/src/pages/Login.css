@@ -1,0 +1,12 @@
+.login-container {
+  max-width: 480px;
+  margin: 50px auto;
+  text-align: center;
+  padding: 20px;
+}
+
+.login-logo-img {
+  width: 170px;
+  max-width: 70%;
+  margin-bottom: 18px;
+}

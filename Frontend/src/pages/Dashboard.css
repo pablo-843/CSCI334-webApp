@@ -1,0 +1,92 @@
+.dash-container {
+  max-width: 700px;
+  margin: 40px auto;
+  padding: 0 20px 60px;
+}
+
+.dash-title {
+  font-size: 28px;
+  color: #1a2744;
+  margin-bottom: 6px;
+}
+
+.dash-subtitle {
+  color: #7a839a;
+  font-size: 15px;
+  margin-bottom: 28px;
+}
+
+.dash-card {
+  background-color: #fff;
+  border-radius: 14px;
+  padding: 28px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.07);
+  margin-bottom: 24px;
+}
+
+.dash-card-title {
+  font-size: 17px;
+  font-weight: 700;
+  color: #1a2744;
+  margin-bottom: 18px;
+  margin-top: 0;
+}
+
+.dash-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #f2f0ed;
+  font-size: 14px;
+  color: #333;
+}
+
+.dash-label {
+  font-weight: 600;
+  color: #1a2744;
+}
+
+.dash-team-note {
+  color: #7a839a;
+  font-size: 13px;
+  margin-bottom: 16px;
+  margin-top: 0;
+}
+
+.dash-team-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.dash-member-pill {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #f2f0ed;
+  border-radius: 8px;
+  padding: 8px 14px;
+}
+
+.dash-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background-color: #ff8f74;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 11px;
+  font-weight: 700;
+  color: #1a2744;
+}
+
+.dash-member-name {
+  font-size: 14px;
+}
+
+.dash-you-tag {
+  color: #7a839a;
+  font-size: 12px;
+}
+

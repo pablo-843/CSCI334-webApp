@@ -1,0 +1,152 @@
+.home-banner {
+  background-color: #1a2744;
+  padding: 60px 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.home-banner-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: 0.1;
+}
+
+.home-banner-content {
+  position: relative;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.home-logo {
+  width: 280px;
+  max-width: 80%;
+  margin-bottom: 18px;
+}
+
+.home-event-badge {
+  background-color: rgba(255, 107, 74, 0.2);
+  color: #ff8f74;
+  font-size: 13px;
+  padding: 6px 16px;
+  border-radius: 20px;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+.home-main-title {
+  color: white;
+  font-size: 48px;
+  margin: 0 0 16px 0;
+}
+
+.home-main-subtitle {
+  color: #dddddd;
+  font-size: 18px;
+  max-width: 650px;
+  margin: 0 auto 30px auto;
+}
+
+.home-banner-actions {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.home-register-button {
+  background-color: #ff6b4a;
+  color: white;
+  padding: 14px 28px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.home-learn-button {
+  color: white;
+  padding: 14px 28px;
+  border: 2px solid white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.home-stats-row {
+  background-color: #ff6b4a;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.home-stat-item {
+  padding: 20px 30px;
+  text-align: center;
+  border-right: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.home-stat-number {
+  color: white;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.home-stat-text {
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 13px;
+  margin-top: 4px;
+}
+
+.home-about-section {
+  background-color: #fff9f5;
+  padding: 60px 20px;
+}
+
+.home-about-section-title {
+  text-align: center;
+  color: #1a2744;
+  font-size: 32px;
+  margin-bottom: 8px;
+}
+
+.home-about-section-subtitle {
+  text-align: center;
+  color: #666666;
+  margin-bottom: 40px;
+}
+
+.home-info-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.home-info-card {
+  background-color: white;
+  border-radius: 16px;
+  padding: 28px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.home-info-icon {
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.home-info-title {
+  color: #1a2744;
+  margin-bottom: 10px;
+}
+
+.home-info-text {
+  color: #555555;
+  line-height: 1.7;
+}
+
